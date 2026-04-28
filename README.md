@@ -32,7 +32,7 @@
 
 <b>🧙 Profile</b>
 <pre>
-Name   : Kristher
+Name   : Kris
 Role   : Full-Stack
 Status : Online 💜
 </pre>
