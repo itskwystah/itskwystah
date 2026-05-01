@@ -64,7 +64,7 @@ Status : Online 💜
 
 <pre>
 > role: Full-Stack Developer
-> status: Active 💜
+// > status: Active 💜
 </pre>
 
 </td>
